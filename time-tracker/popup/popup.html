@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Time Tracker</title>
+  <link rel="stylesheet" href="popup.css">
+  <script src="chart.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Time Tracker</h1>
+      <div class="header-controls">
+        <select id="timeRange">
+          <option value="today">Today</option>
+          <option value="week">This Week</option>
+          <option value="month">This Month</option>
+          <option value="all">All Time</option>
+        </select>
+        <button class="theme-toggle" id="themeToggle" title="Toggle theme">🌙</button>
+      </div>
+    </header>
+    
+    <div class="chart-header">
+      <h2>Time Distribution</h2>
+      <div class="chart-toggle">
+        <button id="byTagsBtn" class="active">By Tags</button>
+        <button id="bySitesBtn">By Sites</button>
+      </div>
+    </div>
+    
+    <div class="chart-container">
+      <canvas id="timeChart"></canvas>
+    </div>
+    
+    <div id="noData" class="no-data" style="display: none;">
+      No data for selected period
+    </div>
+    
+    <div class="current-site">
+      <h2>Current Site</h2>
+      <div class="current-info">
+        <span id="currentDomain">-</span>
+        <select id="currentTag"></select>
+      </div>
+    </div>
+    
+    <div class="sites-list">
+      <h2>Top Sites</h2>
+      <ul id="sitesList"></ul>
+    </div>
+    
+    <footer>
+      <button id="optionsBtn">Manage Tags</button>
+      <button id="clearDataBtn">Clear Data</button>
+    </footer>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>

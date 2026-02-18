@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Time Tracker - Options</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header-row">
+      <h1>Time Tracker Settings</h1>
+      <button class="theme-toggle" id="themeToggle" title="Toggle theme">🌙</button>
+    </div>
+    
+    <section class="tags-section">
+      <h2>Manage Tags</h2>
+      <p class="help-text">Create and customize your time tracking categories</p>
+      
+      <div class="add-tag-form">
+        <input type="text" id="newTagName" placeholder="New tag name" maxlength="20">
+        <input type="color" id="newTagColor" value="#4285f4">
+        <button id="addTagBtn">Add Tag</button>
+      </div>
+      
+      <ul id="tagsList"></ul>
+    </section>
+    
+    <section class="domains-section">
+      <h2>Domain Tags</h2>
+      <p class="help-text">Assign tags to specific domains</p>
+      
+      <div class="search-box">
+        <input type="text" id="domainSearch" placeholder="Search domains...">
+      </div>
+      
+      <ul id="domainsList"></ul>
+    </section>
+    
+    <section class="export-section">
+      <h2>Data Export</h2>
+      <button id="exportBtn">Export Data (JSON)</button>
+    </section>
+  </div>
+  
+  <script src="options.js"></script>
+</body>
+</html>
